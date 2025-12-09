@@ -25,4 +25,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "money", "~> 6.7", ">= 6.7.1"
+gem "money", "~> 7.0"
