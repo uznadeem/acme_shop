@@ -136,8 +136,9 @@ GEM
     matrix (0.4.3)
     mini_mime (1.1.5)
     minitest (5.26.0)
-    money (6.19.0)
-      i18n (>= 0.6.4, <= 2)
+    money (7.0.2)
+      bigdecimal
+      i18n (~> 1.9)
     msgpack (1.8.0)
     net-imap (0.5.12)
       date
@@ -327,7 +328,7 @@ DEPENDENCIES
   debug
   importmap-rails
   jbuilder
-  money (~> 6.7, >= 6.7.1)
+  money (~> 7.0)
   pg (~> 1.1)
   puma (>= 5.0)
   rails (~> 7.2.2, >= 7.2.2.1)
